@@ -1,36 +1,45 @@
 # Kia ora, I’m Cal
 
-I connect the tools organisations already run using clean endpoints, MCPs, and practical software, giving small teams real leverage without a six-month integration project or another bloated dashboard. AI only goes where it removes genuine daily friction, rather than bolting generic AI onto everything and wondering three months later why nobody touches it. Everything underneath stays model-agnostic so the setup moves with the times instead of locking into one vendor.
+I build frameworks that connect the software an organisation already uses, so small teams can get more done without spending their days moving information between systems.
+
+I’m particularly interested in what becomes possible when AI can work across those systems, with reliable records, clear permissions and people still making the decisions.
+
+**The AI will keep changing. The foundations should last.**
 
 <picture>
+  <source media="(max-width: 600px) and (prefers-color-scheme: dark)" srcset="assets/connected-systems-mobile-dark.svg">
+  <source media="(max-width: 600px)" srcset="assets/connected-systems-mobile-light.svg">
   <source media="(prefers-color-scheme: dark)" srcset="assets/connected-systems-dark.svg">
-  <img src="assets/connected-systems-light.svg" width="760" alt="Existing tools (email and inbox, payments and billing, accounts and banking, events and website) stay put on the left and connect through verified endpoints and MCPs into a verified data spine with full activity, rules, and no free access. AI sits only at real friction points such as Kyne Compose, backed by a swappable model-agnostic slot, while people step out of manual glue on the right to review, approve, and run live artifacts and local apps.">
+  <img src="assets/connected-systems-light.svg" width="760" alt="Kyne brings together website sign-ups, Stripe payments, Xero accounts, Postmark email delivery and Humanitix tickets. An AI assistant can read Kyne alongside Microsoft 365 and Asana. Staff check the sources and decide what to do. The AI model can change while the records and rules stay in place.">
 </picture>
 
-## Live systems built this way
+**Who actually needs a renewal reminder?**
 
-**[Kyne](https://calmren.com/kyne)** acts as an organisational **data spine** rather than a traditional screen-heavy CRM, capturing contacts and their activity across payments, accounting, events, email, and website forms. AI and assistants never get free rein over raw data: they connect exclusively through **verified, permissioned endpoints** so figures aren’t hallucinated. That gives teams purpose-built workflows like **Kyne Compose** (publishing without losing an afternoon to a rich-text editor), alongside the freedom to spin up live artifacts, focused views, or small apps on their own machine without building another bloated dashboard. In production in New Zealand.
+Xero shows one member has already paid by bank transfer. Postmark shows another member’s email bounced. A third has replied to the team’s Outlook inbox asking for a call.
 
-**[Newsren](https://calmren.com/newsren)** reads across news sources, maps the people, themes, and developments that connect, and turns them into a focused briefing rather than another noisy feed. Live in production.
+The assistant can check Kyne alongside the inbox and show where each answer came from. Staff can take the first person off the reminder list, check the second person’s address and ring the third.
 
-## Keeping production solid as models move
+## How the framework fits together
 
-Generating code is the easy part now; keeping real organisations safe in daily production is the work. Changes ship through a lean, model-agnostic verification harness across rival AI models so no model marks its own homework, backed by exact-commit reviews and risk-triggered checks. Rule one is that every line in the harness has to earn its place: test across as many models as you can afford, and set time aside continuously to prune and adjust as models change so yesterday’s scaffolding never gets in the way.
+Kyne keeps a history for each person. Conversations, documents and tasks stay in the tools the team already uses. The assistant can read across them without copying the whole inbox into a CRM.
 
-<details>
-<summary><strong>Example: Publishing without rich-text editor misery (Kyne Compose)</strong></summary>
-<br>
-Instead of dragging columns, fixing spacing bugs, and juggling recipient lists across separate tabs, staff write plain content once. Deterministic templates and consent rules shape the send, a second person reviews and approves, and delivery events flow straight back to the relationship history.
-</details>
+| An all-in-one CRM | A connected framework |
+| --- | --- |
+| Start with the suite’s workflows | Start with how the team works |
+| Bring records into one platform | Keep each record where it belongs |
+| Build reports for recurring questions | Ask new questions across tools |
+| Use the AI built into the suite | Switch assistants as models improve |
 
-<details>
-<summary><strong>Example: Payments, accounts, and records without CSV glue</strong></summary>
-<br>
-Recurring payments, accounting and bank activity, event tickets, and website enquiries connect directly into one privacy-isolated timeline. Routine matches reconcile automatically so people only spend time on genuine edge cases.
-</details>
+## What I’ve built
+
+**[Kyne](https://calmren.com/kyne)** is the part of this framework that connects people with their payments, event bookings and email history. It’s in production in New Zealand.
+
+**[Newsren](https://calmren.com/newsren)** follows people and developing stories across news sources and turns the connections into a briefing. It’s also in production.
 
 ---
 
-Production repositories stay private because real organisations run on them, though I share sanitised harness patterns and occasional working notes as things prove out. Currently at capacity for client builds; more context lives at [calmren.com](https://calmren.com).
+Production repositories stay private because real organisations run on them. I share occasional working notes and examples with identifying details removed.
+
+I’m currently at capacity for client builds. You can find out more at [calmren.com](https://calmren.com).
 
 <sub>Carleen Chamberlain · Calmren · Aotearoa New Zealand</sub>

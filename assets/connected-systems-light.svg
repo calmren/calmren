@@ -1,25 +1,21 @@
-<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 760 292" width="760" height="292" role="img" aria-labelledby="title desc">
-  <title id="title">Same tools, clean wiring, swappable AI</title>
-  <desc id="desc">Existing tools (Email and Inbox, Payments and Billing, Accounts and Banking, Events and Website) stay fixed on the left and connect through verified endpoints and MCPs into a verified data spine of contact activity, rules, and strict permissions (no free access). AI is applied surgically at friction points like Kyne Compose, backed by a hot-swappable model-agnostic adapter slot, while people step out of the middle to review, approve, and run live artifacts and local apps.</desc>
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 760 336" width="760" height="336" role="img" aria-labelledby="title desc">
+  <title id="title">How the connected framework works</title>
+  <desc id="desc">Kyne brings together sign-ups, payments, accounts, email delivery and event tickets. The AI assistant can read Kyne and check Microsoft 365 and Asana separately. People check the sources and decide what to do. The model can change while records and rules stay put.</desc>
   <style>
     .bg { fill: #f6fafa; stroke: #d5e2e2; stroke-width: 1.25; }
-    .sans { font-family: ui-sans-serif, -apple-system, BlinkMacSystemFont, "Segoe UI", Helvetica, Arial, sans-serif; }
+    text { font-family: ui-sans-serif, -apple-system, BlinkMacSystemFont, "Segoe UI", Helvetica, Arial, sans-serif; }
     .mono { font-family: ui-monospace, SFMono-Regular, "SF Mono", Menlo, Consolas, monospace; letter-spacing: 0.04em; }
     .zone-hdr { fill: #3d5151; font-size: 11px; font-weight: 600; }
     .tool-box { fill: #ffffff; stroke: #b8cccc; stroke-width: 1.4; }
-    .tool-txt { fill: #132222; font-size: 13px; font-weight: 500; text-anchor: middle; }
+    .tool-txt { fill: #132222; font-size: 13px; font-weight: 600; text-anchor: middle; }
     .wire { fill: none; stroke: #1f6361; stroke-width: 1.8; }
-    .bus-box { fill: #18514f; stroke: #123e3d; stroke-width: 1.2; }
-    .bus-txt { fill: #ffffff; font-size: 11px; font-weight: 600; text-anchor: middle; }
     .core-box { fill: #ffffff; stroke: #1f6361; stroke-width: 1.75; }
-    .core-title { fill: #132222; font-size: 13.5px; font-weight: 600; }
-    .node-box { fill: #f2f8f8; stroke: #bdd2d2; stroke-width: 1.25; }
-    .node-box-hi { fill: #edf7f6; stroke: #1f6361; stroke-width: 1.4; }
+    .core-title { fill: #132222; font-size: 16px; font-weight: 600; }
     .node-dot { fill: #18514f; }
     .node-title { fill: #132222; font-size: 12.5px; font-weight: 600; }
-    .node-sub { fill: #3c5050; font-size: 11.5px; }
+    .node-sub { fill: #3c5050; font-size: 12px; }
     .slot-outline { fill: #f8fbfb; stroke: #1f6361; stroke-width: 1.4; stroke-dasharray: 5 4; }
-    .slot-lbl { fill: #3c5050; font-size: 10.5px; font-weight: 600; }
+    .slot-lbl { fill: #3c5050; font-size: 11px; font-weight: 600; }
     .pill-a { fill: #18514f; }
     .pill-b { fill: #255a46; }
     .pill-c { fill: #2a4d63; }
@@ -27,7 +23,8 @@
     .you-box { fill: #18514f; stroke: #123e3d; stroke-width: 1.4; }
     .you-title { fill: #ffffff; font-size: 15.5px; font-weight: 600; text-anchor: middle; }
     .you-sub { fill: #dff1f0; font-size: 12px; text-anchor: middle; }
-    .foot { fill: #445858; font-size: 11.5px; text-anchor: middle; }
+    .foot { fill: #445858; font-size: 12px; text-anchor: middle; }
+    .divider { stroke: #bdd2d2; }
     .c1 { opacity: 1; }
     .c2, .c3, .pulse { opacity: 0; }
 
@@ -53,96 +50,99 @@
     }
   </style>
 
-  <!-- Subtle architectural canvas -->
-  <rect class="bg" x="1" y="1" width="758" height="290" rx="12" />
-
-  <!-- Column headers -->
-  <text class="mono zone-hdr" x="16" y="25">EXISTING TOOLS</text>
-  <text class="mono zone-hdr" x="268" y="25">VERIFIED DATA SPINE</text>
-  <text class="mono zone-hdr" x="608" y="25">OUT OF THE MIDDLE</text>
-
-  <!-- Zone 1: Existing tools (stay fixed) -->
+  <!-- Specialist services feed Kyne. Office tools stay separate. -->
+  <rect class="bg" x="1" y="1" width="758" height="334" rx="12" />
+    <text class="mono zone-hdr" x="16" y="25" text-anchor="start">EXISTING TOOLS</text>
+    <text class="mono zone-hdr" x="220" y="25" text-anchor="start">SHARED RECORDS</text>
+    <text class="mono zone-hdr" x="220" y="190" text-anchor="start">OFFICE TOOLS</text>
+    <text class="mono zone-hdr" x="424" y="25" text-anchor="start">ASK A QUESTION</text>
+    <text class="mono zone-hdr" x="612" y="25" text-anchor="start">TAKE ACTION</text>
+  <path class="wire" d="M188 61 C204 61, 204 56, 220 56" />
   <g transform="translate(16, 38)">
-    <rect class="tool-box" width="156" height="44" rx="7" />
-    <text class="sans tool-txt" x="78" y="27">Email &amp; Inbox</text>
+    <rect class="tool-box" width="172" height="46" rx="7" />
+    <text class="tool-txt" x="86" y="20" text-anchor="middle">Website</text>
+    <text class="node-sub" x="86" y="36" text-anchor="middle">Forms &amp; sign-ups</text>
   </g>
-  <g transform="translate(16, 94)">
-    <rect class="tool-box" width="156" height="44" rx="7" />
-    <text class="sans tool-txt" x="78" y="27">Payments &amp; Billing</text>
+  <path class="wire" d="M188 115 C204 115, 204 78, 220 78" />
+  <g transform="translate(16, 92)">
+    <rect class="tool-box" width="172" height="46" rx="7" />
+    <text class="tool-txt" x="86" y="20" text-anchor="middle">Payments</text>
+    <text class="node-sub" x="86" y="36" text-anchor="middle">Stripe</text>
   </g>
-  <g transform="translate(16, 150)">
-    <rect class="tool-box" width="156" height="44" rx="7" />
-    <text class="sans tool-txt" x="78" y="27">Accounts &amp; Banking</text>
+  <path class="wire" d="M188 169 C204 169, 204 100, 220 100" />
+  <g transform="translate(16, 146)">
+    <rect class="tool-box" width="172" height="46" rx="7" />
+    <text class="tool-txt" x="86" y="20" text-anchor="middle">Accounting &amp; banking</text>
+    <text class="node-sub" x="86" y="36" text-anchor="middle">Xero</text>
   </g>
-  <g transform="translate(16, 206)">
-    <rect class="tool-box" width="156" height="44" rx="7" />
-    <text class="sans tool-txt" x="78" y="27">Events &amp; Website</text>
+  <path class="wire" d="M188 223 C204 223, 204 122, 220 122" />
+  <g transform="translate(16, 200)">
+    <rect class="tool-box" width="172" height="46" rx="7" />
+    <text class="tool-txt" x="86" y="20" text-anchor="middle">Email delivery</text>
+    <text class="node-sub" x="86" y="36" text-anchor="middle">Postmark</text>
   </g>
-
-  <!-- Zone 2: Clean wiring + MCP / Endpoint bus -->
-  <path class="wire" d="M172 60 C188 60, 190 78, 206 78" />
-  <path class="wire" d="M172 116 C188 116, 190 122, 206 122" />
-  <path class="wire" d="M172 172 C188 172, 190 166, 206 166" />
-  <path class="wire" d="M172 228 C188 228, 190 210, 206 210" />
-
-  <rect class="bus-box" x="206" y="38" width="34" height="212" rx="7" />
-  <text class="mono bus-txt" transform="translate(227, 144) rotate(-90)">VERIFIED ENDPOINTS · MCP</text>
-
-  <path class="wire" d="M240 102 H268" />
-  <path class="wire" d="M240 186 H268" />
-
-  <!-- Zone 3: Connected operational layer -->
-  <rect class="core-box" x="268" y="38" width="314" height="212" rx="10" />
-  <text class="sans core-title" x="286" y="63">Full activity, rules &amp; no free access</text>
-
-  <!-- Surgical friction node 1: Kyne Compose -->
-  <g transform="translate(284, 76)">
-    <rect class="node-box-hi" width="282" height="42" rx="6" />
-    <circle class="node-dot" cx="14" cy="21" r="4.5" />
-    <text class="sans node-title" x="26" y="18">Kyne Compose</text>
-    <text class="sans node-sub" x="26" y="34">Plain draft to clean layout</text>
+  <path class="wire" d="M188 277 C204 277, 204 144, 220 144" />
+  <g transform="translate(16, 254)">
+    <rect class="tool-box" width="172" height="46" rx="7" />
+    <text class="tool-txt" x="86" y="20" text-anchor="middle">Event tickets</text>
+    <text class="node-sub" x="86" y="36" text-anchor="middle">Humanitix</text>
   </g>
-
-  <!-- Surgical friction node 2: Relationship & reconciliation -->
-  <g transform="translate(284, 126)">
-    <rect class="node-box" width="282" height="42" rx="6" />
-    <circle class="node-dot" cx="14" cy="21" r="4.5" />
-    <text class="sans node-title" x="26" y="18">Relationship &amp; payment match</text>
-    <text class="sans node-sub" x="26" y="34">Routine matches; edge cases flagged</text>
+  <path class="wire" d="M392 100 C408 100, 408 112, 424 112 M392 223 C408 223, 408 198, 424 198 M392 277 C408 277, 408 228, 424 228" />
+  <path class="wire" d="M584 169 H612" />
+    <circle class="node-dot pulse" cx="598" cy="169" r="3.5" />
+  <g transform="translate(220, 38)">
+    <rect class="core-box" width="172" height="124" rx="10" />
+    <text class="core-title" x="86" y="26" text-anchor="middle">Kyne</text>
+    <text class="node-sub" x="86" y="45" text-anchor="middle">One history per person</text>
+    <path class="divider" d="M15 56 H157" />
+    <text class="node-title" x="86" y="76" text-anchor="middle">Memberships</text>
+    <text class="node-title" x="86" y="94" text-anchor="middle">Payments &amp; events</text>
+    <text class="node-title" x="86" y="112" text-anchor="middle">Email activity</text>
   </g>
-
-  <!-- Hot-swappable Model-Agnostic Slot (c1 stays permanently opaque underneath c2/c3) -->
-  <g transform="translate(284, 178)">
-    <rect class="slot-outline" width="282" height="60" rx="7" />
-    <text class="mono slot-lbl" x="12" y="17">MODEL-AGNOSTIC ADAPTER SLOT</text>
-
-    <g class="c1">
-      <rect class="pill-a" x="10" y="24" width="262" height="28" rx="5" />
-      <text class="sans pill-txt" x="141" y="42">Cloud or Local LLM (swappable)</text>
-    </g>
-    <g class="c2">
-      <rect class="pill-b" x="10" y="24" width="262" height="28" rx="5" />
-      <text class="sans pill-txt" x="141" y="42">Frontier Cloud LLM (swappable)</text>
-    </g>
-    <g class="c3">
-      <rect class="pill-c" x="10" y="24" width="262" height="28" rx="5" />
-      <text class="sans pill-txt" x="141" y="42">Private Local LLM (on-premise)</text>
-    </g>
+  <g transform="translate(220, 200)">
+    <rect class="tool-box" width="172" height="46" rx="7" />
+    <text class="tool-txt" x="86" y="20" text-anchor="middle">Microsoft 365</text>
+    <text class="node-sub" x="86" y="36" text-anchor="middle">Inbox, calendar &amp; files</text>
   </g>
-
-  <!-- Zone 4: Human steps out of the middle -->
-  <path class="wire" d="M582 144 H608" />
-  <circle class="node-dot pulse" cx="595" cy="144" r="3.5" />
-
-  <g transform="translate(608, 94)">
-    <rect class="you-box" width="136" height="100" rx="10" />
-    <text class="sans you-title" x="68" y="40">You decide</text>
-    <text class="sans you-sub" x="68" y="62">Review &amp; approve</text>
-    <text class="sans you-sub" x="68" y="80">Artifacts &amp; apps</text>
+  <g transform="translate(220, 254)">
+    <rect class="tool-box" width="172" height="46" rx="7" />
+    <text class="tool-txt" x="86" y="20" text-anchor="middle">Asana</text>
+    <text class="node-sub" x="86" y="36" text-anchor="middle">Tasks &amp; projects</text>
   </g>
-
-  <!-- Grounding footer captions -->
-  <text class="sans foot" x="90" y="274">Keep what already works</text>
-  <text class="sans foot" x="423" y="274">Models change; records and rules stay put</text>
-  <text class="sans foot" x="676" y="274">Minutes, not hours</text>
+  <!-- The assistant can read authorised sources. Only the model changes. -->
+  <g transform="translate(424, 67)">
+    <rect class="core-box" width="160" height="204" rx="10" />
+    <text class="core-title" x="80" y="27" text-anchor="middle">AI assistant</text>
+    <text class="node-title" x="80" y="49" text-anchor="middle">Reads Kyne and</text>
+    <text class="node-title" x="80" y="66" text-anchor="middle">your office tools</text>
+    <path class="divider" d="M14 80 H146" />
+    <text class="node-sub" x="80" y="101" text-anchor="middle">Read-only in Kyne</text>
+    <text class="node-sub" x="80" y="118" text-anchor="middle">Shows its sources</text>
+  <g transform="translate(8, 131)">
+    <rect class="slot-outline" width="144" height="64" rx="7" />
+    <text class="mono slot-lbl" x="72" y="19" text-anchor="middle">AI MODEL</text>
+  <g transform="translate(7, 26)" class="c1">
+    <rect class="pill-a" width="130" height="30" rx="5" />
+    <text class="pill-txt" x="65" y="20" text-anchor="middle">Cloud or local</text>
+  </g>
+  <g transform="translate(7, 26)" class="c2">
+    <rect class="pill-b" width="130" height="30" rx="5" />
+    <text class="pill-txt" x="65" y="20" text-anchor="middle">Cloud model</text>
+  </g>
+  <g transform="translate(7, 26)" class="c3">
+    <rect class="pill-c" width="130" height="30" rx="5" />
+    <text class="pill-txt" x="65" y="20" text-anchor="middle">Local model</text>
+  </g>
+  </g>
+  </g>
+  <g transform="translate(612, 116)">
+    <rect class="you-box" width="132" height="106" rx="10" />
+    <text class="you-title" x="66" y="36" text-anchor="middle">You decide</text>
+    <text class="you-sub" x="66" y="60" text-anchor="middle">Review the facts</text>
+    <text class="you-sub" x="66" y="79" text-anchor="middle">Choose what to do</text>
+  </g>
+    <text class="foot" x="102" y="321" text-anchor="middle">Keep what works</text>
+    <text class="foot" x="306" y="321" text-anchor="middle">Records and rules stay put</text>
+    <text class="foot" x="504" y="321" text-anchor="middle">Models can change</text>
+    <text class="foot" x="678" y="321" text-anchor="middle">People stay in control</text>
 </svg>

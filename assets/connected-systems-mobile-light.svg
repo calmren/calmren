@@ -1,0 +1,140 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 356 560" width="356" height="560" role="img" aria-labelledby="title desc">
+  <title id="title">How the connected framework works</title>
+  <desc id="desc">Kyne brings together sign-ups, payments, accounts, email delivery and event tickets. The AI assistant can read Kyne and check Microsoft 365 and Asana separately. People check the sources and decide what to do. The model can change while records and rules stay put.</desc>
+  <style>
+    .bg { fill: #f6fafa; stroke: #d5e2e2; stroke-width: 1.25; }
+    text { font-family: ui-sans-serif, -apple-system, BlinkMacSystemFont, "Segoe UI", Helvetica, Arial, sans-serif; }
+    .mono { font-family: ui-monospace, SFMono-Regular, "SF Mono", Menlo, Consolas, monospace; letter-spacing: 0.04em; }
+    .zone-hdr { fill: #3d5151; font-size: 11px; font-weight: 600; }
+    .tool-box { fill: #ffffff; stroke: #b8cccc; stroke-width: 1.4; }
+    .tool-txt { fill: #132222; font-size: 13px; font-weight: 600; text-anchor: middle; }
+    .wire { fill: none; stroke: #1f6361; stroke-width: 1.8; }
+    .core-box { fill: #ffffff; stroke: #1f6361; stroke-width: 1.75; }
+    .core-title { fill: #132222; font-size: 16px; font-weight: 600; }
+    .node-dot { fill: #18514f; }
+    .node-title { fill: #132222; font-size: 12.5px; font-weight: 600; }
+    .node-sub { fill: #3c5050; font-size: 12px; }
+    .slot-outline { fill: #f8fbfb; stroke: #1f6361; stroke-width: 1.4; stroke-dasharray: 5 4; }
+    .slot-lbl { fill: #3c5050; font-size: 11px; font-weight: 600; }
+    .pill-a { fill: #18514f; }
+    .pill-b { fill: #255a46; }
+    .pill-c { fill: #2a4d63; }
+    .pill-txt { fill: #ffffff; font-size: 12px; font-weight: 600; text-anchor: middle; }
+    .you-box { fill: #18514f; stroke: #123e3d; stroke-width: 1.4; }
+    .you-title { fill: #ffffff; font-size: 15.5px; font-weight: 600; text-anchor: middle; }
+    .you-sub { fill: #dff1f0; font-size: 12px; text-anchor: middle; }
+    .foot { fill: #445858; font-size: 12px; text-anchor: middle; }
+    .divider { stroke: #bdd2d2; }
+    .c1 { opacity: 1; }
+    .c2, .c3, .pulse { opacity: 0; }
+
+    @media (prefers-reduced-motion: no-preference) {
+      .c2 { animation: showTwo 15s steps(1, end) infinite; }
+      .c3 { animation: showThree 15s steps(1, end) infinite; }
+      .pulse { animation: travel 5s ease-in-out infinite; }
+    }
+
+    @keyframes showTwo {
+      0% { opacity: 0; }
+      33.33% { opacity: 1; }
+      66.66%, 100% { opacity: 0; }
+    }
+    @keyframes showThree {
+      0% { opacity: 0; }
+      66.66% { opacity: 1; }
+      100% { opacity: 0; }
+    }
+    @keyframes travel {
+      0%, 100% { opacity: 0.25; }
+      50% { opacity: 1; }
+    }
+  </style>
+
+  <!-- Narrow screens keep office tools and the contact history on separate paths. -->
+  <rect class="bg" x="1" y="1" width="354" height="558" rx="12" />
+    <text class="mono zone-hdr" x="12" y="24" text-anchor="start">EXISTING TOOLS</text>
+    <text class="mono zone-hdr" x="184" y="24" text-anchor="start">SHARED RECORDS</text>
+    <text class="mono zone-hdr" x="12" y="291" text-anchor="start">OFFICE TOOLS</text>
+  <path class="wire" d="M162 56 C173 56, 173 78, 184 78" />
+  <g transform="translate(12, 36)">
+    <rect class="tool-box" width="150" height="40" rx="7" />
+    <text class="tool-txt" x="75" y="17" text-anchor="middle">Website</text>
+    <text class="node-sub" x="75" y="33" text-anchor="middle">Forms &amp; sign-ups</text>
+  </g>
+  <path class="wire" d="M162 102 C173 102, 173 111, 184 111" />
+  <g transform="translate(12, 82)">
+    <rect class="tool-box" width="150" height="40" rx="7" />
+    <text class="tool-txt" x="75" y="17" text-anchor="middle">Payments</text>
+    <text class="node-sub" x="75" y="33" text-anchor="middle">Stripe</text>
+  </g>
+  <path class="wire" d="M162 148 C173 148, 173 144, 184 144" />
+  <g transform="translate(12, 128)">
+    <rect class="tool-box" width="150" height="40" rx="7" />
+    <text class="tool-txt" x="75" y="17" text-anchor="middle">Accounting &amp; banking</text>
+    <text class="node-sub" x="75" y="33" text-anchor="middle">Xero</text>
+  </g>
+  <path class="wire" d="M162 194 C173 194, 173 177, 184 177" />
+  <g transform="translate(12, 174)">
+    <rect class="tool-box" width="150" height="40" rx="7" />
+    <text class="tool-txt" x="75" y="17" text-anchor="middle">Email delivery</text>
+    <text class="node-sub" x="75" y="33" text-anchor="middle">Postmark</text>
+  </g>
+  <path class="wire" d="M162 240 C173 240, 173 210, 184 210" />
+  <g transform="translate(12, 220)">
+    <rect class="tool-box" width="150" height="40" rx="7" />
+    <text class="tool-txt" x="75" y="17" text-anchor="middle">Event tickets</text>
+    <text class="node-sub" x="75" y="33" text-anchor="middle">Humanitix</text>
+  </g>
+  <path class="wire" d="M264 223 V269 M162 331 C173 331, 173 315, 184 315 M162 399 C173 399, 173 363, 184 363 M264 451 V475" />
+    <circle class="node-dot pulse" cx="264" cy="463" r="3.5" />
+  <g transform="translate(184, 65)">
+    <rect class="core-box" width="160" height="158" rx="10" />
+    <text class="core-title" x="80" y="31" text-anchor="middle">Kyne</text>
+    <text class="node-sub" x="80" y="53" text-anchor="middle">One history per person</text>
+    <path class="divider" d="M14 69 H146" />
+    <text class="node-title" x="80" y="92" text-anchor="middle">Memberships</text>
+    <text class="node-title" x="80" y="114" text-anchor="middle">Payments &amp; events</text>
+    <text class="node-title" x="80" y="136" text-anchor="middle">Email activity</text>
+  </g>
+  <g transform="translate(12, 303)">
+    <rect class="tool-box" width="150" height="56" rx="7" />
+    <text class="tool-txt" x="75" y="25" text-anchor="middle">Microsoft 365</text>
+    <text class="node-sub" x="75" y="41" text-anchor="middle">Inbox, calendar &amp; files</text>
+  </g>
+  <g transform="translate(12, 371)">
+    <rect class="tool-box" width="150" height="56" rx="7" />
+    <text class="tool-txt" x="75" y="25" text-anchor="middle">Asana</text>
+    <text class="node-sub" x="75" y="41" text-anchor="middle">Tasks &amp; projects</text>
+  </g>
+  <g transform="translate(184, 269)">
+    <rect class="core-box" width="160" height="182" rx="10" />
+    <text class="core-title" x="80" y="24" text-anchor="middle">AI assistant</text>
+    <text class="node-title" x="80" y="45" text-anchor="middle">Reads Kyne and</text>
+    <text class="node-title" x="80" y="61" text-anchor="middle">your office tools</text>
+    <path class="divider" d="M12 70 H148" />
+    <text class="node-sub" x="80" y="87" text-anchor="middle">Read-only in Kyne</text>
+    <text class="node-sub" x="80" y="103" text-anchor="middle">Shows its sources</text>
+  <g transform="translate(8, 110)">
+    <rect class="slot-outline" width="144" height="64" rx="7" />
+    <text class="mono slot-lbl" x="72" y="19" text-anchor="middle">AI MODEL</text>
+  <g transform="translate(7, 26)" class="c1">
+    <rect class="pill-a" width="130" height="30" rx="5" />
+    <text class="pill-txt" x="65" y="20" text-anchor="middle">Cloud or local</text>
+  </g>
+  <g transform="translate(7, 26)" class="c2">
+    <rect class="pill-b" width="130" height="30" rx="5" />
+    <text class="pill-txt" x="65" y="20" text-anchor="middle">Cloud model</text>
+  </g>
+  <g transform="translate(7, 26)" class="c3">
+    <rect class="pill-c" width="130" height="30" rx="5" />
+    <text class="pill-txt" x="65" y="20" text-anchor="middle">Local model</text>
+  </g>
+  </g>
+  </g>
+  <g transform="translate(12, 475)">
+    <rect class="you-box" width="332" height="56" rx="10" />
+    <text class="you-title" x="166" y="23" text-anchor="middle">You decide</text>
+    <text class="you-sub" x="166" y="43" text-anchor="middle">Review the facts and choose what to do</text>
+  </g>
+    <text class="foot" x="178" y="549" text-anchor="middle">Models can change. Records and rules stay put.</text>
+</svg>
