@@ -7,13 +7,13 @@ I connect the tools organisations already run using clean endpoints, MCPs, and p
   <img src="assets/connected-systems-light.svg" width="760" alt="Existing tools (email, Stripe payments, Xero accounts, events and website) stay put on the left and connect via MCPs and clean endpoints into an operational layer of tidy records, rules, and permissions. AI sits only at real friction points such as Kyne Compose, backed by a swappable model-agnostic slot, while a person steps out of manual glue to review and decide on the right.">
 </picture>
 
-### Live systems built this way
+## Live systems built this way
 
 **[Kyne](https://calmren.com/kyne)** keeps contacts, payments, event registrations, and communications together alongside Stripe, Xero, Postmark, Humanitix, and website forms. It includes **Kyne Compose**: one person drafts, clear rules handle the layout, another checks it, and nobody loses an afternoon fighting a rich-text editor. In production in New Zealand.
 
 **[Newsren](https://calmren.com/newsren)** reads across news sources, maps the people, themes, and developments that connect, and turns them into a focused briefing rather than another noisy feed. Live in production.
 
-### Keeping production solid as models move
+## Keeping production solid as models move
 
 Generating code is the easy part now; keeping real organisations safe in daily production is the work. Changes ship through a lean, model-agnostic verification harness across rival AI models so no model marks its own homework, backed by exact-commit reviews and risk-triggered checks. Rule one is that every line in the harness has to earn its place: test across as many models as you can afford, and set time aside continuously to prune and adjust as models change so yesterday’s scaffolding never gets in the way.
 
