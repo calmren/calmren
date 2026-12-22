@@ -1,6 +1,6 @@
 <svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 760 292" width="760" height="292" role="img" aria-labelledby="title desc">
   <title id="title">Same tools, clean wiring, swappable AI</title>
-  <desc id="desc">Existing tools (Email and Inbox, Payments and Billing, Accounts and Banking, Events and Website) stay fixed on the left and connect through MCPs and clean endpoints into an operational framework of tidy records, rules, and permissions. AI is applied surgically at friction points like Kyne Compose, backed by a hot-swappable model-agnostic adapter slot, while the human steps out of the middle to review and decide.</desc>
+  <desc id="desc">Existing tools (Email and Inbox, Payments and Billing, Accounts and Banking, Events and Website) stay fixed on the left and connect through verified endpoints and MCPs into a verified data spine of contact activity, rules, and strict permissions (no free access). AI is applied surgically at friction points like Kyne Compose, backed by a hot-swappable model-agnostic adapter slot, while people step out of the middle to review, approve, and run live artifacts and local apps.</desc>
   <style>
     .bg { fill: #0e1617; stroke: #233637; stroke-width: 1.25; }
     .sans { font-family: ui-sans-serif, -apple-system, BlinkMacSystemFont, "Segoe UI", Helvetica, Arial, sans-serif; }
@@ -58,8 +58,8 @@
 
   <!-- Column headers -->
   <text class="mono zone-hdr" x="16" y="25">EXISTING TOOLS</text>
-  <text class="mono zone-hdr" x="268" y="25">CONNECTED FRAMEWORK</text>
-  <text class="mono zone-hdr" x="610" y="25">OUT OF THE MIDDLE</text>
+  <text class="mono zone-hdr" x="268" y="25">VERIFIED DATA SPINE</text>
+  <text class="mono zone-hdr" x="608" y="25">OUT OF THE MIDDLE</text>
 
   <!-- Zone 1: Existing tools (stay fixed) -->
   <g transform="translate(16, 38)">
@@ -86,14 +86,14 @@
   <path class="wire" d="M172 228 C188 228, 190 210, 206 210" />
 
   <rect class="bus-box" x="206" y="38" width="34" height="212" rx="7" />
-  <text class="mono bus-txt" transform="translate(227, 144) rotate(-90)">MCPs + ENDPOINTS</text>
+  <text class="mono bus-txt" transform="translate(227, 144) rotate(-90)">VERIFIED ENDPOINTS · MCP</text>
 
   <path class="wire" d="M240 102 H268" />
   <path class="wire" d="M240 186 H268" />
 
   <!-- Zone 3: Connected operational layer -->
   <rect class="core-box" x="268" y="38" width="314" height="212" rx="10" />
-  <text class="sans core-title" x="286" y="63">Tidy records, clear rules &amp; privacy</text>
+  <text class="sans core-title" x="286" y="63">Full activity, rules &amp; no free access</text>
 
   <!-- Surgical friction node 1: Kyne Compose -->
   <g transform="translate(284, 76)">
@@ -131,14 +131,14 @@
   </g>
 
   <!-- Zone 4: Human steps out of the middle -->
-  <path class="wire" d="M582 144 H610" />
-  <circle class="node-dot pulse" cx="596" cy="144" r="3.5" />
+  <path class="wire" d="M582 144 H608" />
+  <circle class="node-dot pulse" cx="595" cy="144" r="3.5" />
 
-  <g transform="translate(610, 94)">
-    <rect class="you-box" width="132" height="100" rx="10" />
-    <text class="sans you-title" x="66" y="40">You decide</text>
-    <text class="sans you-sub" x="66" y="62">Review &amp; approve</text>
-    <text class="sans you-sub" x="66" y="80">Zero CSV glue</text>
+  <g transform="translate(608, 94)">
+    <rect class="you-box" width="136" height="100" rx="10" />
+    <text class="sans you-title" x="68" y="40">You decide</text>
+    <text class="sans you-sub" x="68" y="62">Review &amp; approve</text>
+    <text class="sans you-sub" x="68" y="80">Artifacts &amp; apps</text>
   </g>
 
   <!-- Grounding footer captions -->
