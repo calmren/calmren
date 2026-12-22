@@ -1,6 +1,6 @@
 <svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 760 292" width="760" height="292" role="img" aria-labelledby="title desc">
   <title id="title">Same tools, clean wiring, swappable AI</title>
-  <desc id="desc">Existing tools (Email and Postmark, Stripe Payments, Xero Accounts, Events and Website) stay fixed on the left and connect through MCPs and clean endpoints into an operational framework of tidy records, rules, and permissions. AI is applied surgically at friction points like Kyne Compose, backed by a hot-swappable model-agnostic adapter slot, while the human steps out of the middle to review and decide.</desc>
+  <desc id="desc">Existing tools (Email and Inbox, Payments and Billing, Accounts and Banking, Events and Website) stay fixed on the left and connect through MCPs and clean endpoints into an operational framework of tidy records, rules, and permissions. AI is applied surgically at friction points like Kyne Compose, backed by a hot-swappable model-agnostic adapter slot, while the human steps out of the middle to review and decide.</desc>
   <style>
     .bg { fill: #0e1617; stroke: #233637; stroke-width: 1.25; }
     .sans { font-family: ui-sans-serif, -apple-system, BlinkMacSystemFont, "Segoe UI", Helvetica, Arial, sans-serif; }
@@ -57,46 +57,46 @@
   <rect class="bg" x="1" y="1" width="758" height="290" rx="12" />
 
   <!-- Column headers -->
-  <text class="mono zone-hdr" x="18" y="25">EXISTING TOOLS</text>
-  <text class="mono zone-hdr" x="266" y="25">CONNECTED FRAMEWORK</text>
+  <text class="mono zone-hdr" x="16" y="25">EXISTING TOOLS</text>
+  <text class="mono zone-hdr" x="268" y="25">CONNECTED FRAMEWORK</text>
   <text class="mono zone-hdr" x="610" y="25">OUT OF THE MIDDLE</text>
 
   <!-- Zone 1: Existing tools (stay fixed) -->
-  <g transform="translate(18, 38)">
-    <rect class="tool-box" width="148" height="44" rx="7" />
-    <text class="sans tool-txt" x="74" y="27">Email &amp; Postmark</text>
+  <g transform="translate(16, 38)">
+    <rect class="tool-box" width="156" height="44" rx="7" />
+    <text class="sans tool-txt" x="78" y="27">Email &amp; Inbox</text>
   </g>
-  <g transform="translate(18, 94)">
-    <rect class="tool-box" width="148" height="44" rx="7" />
-    <text class="sans tool-txt" x="74" y="27">Payments (Stripe)</text>
+  <g transform="translate(16, 94)">
+    <rect class="tool-box" width="156" height="44" rx="7" />
+    <text class="sans tool-txt" x="78" y="27">Payments &amp; Billing</text>
   </g>
-  <g transform="translate(18, 150)">
-    <rect class="tool-box" width="148" height="44" rx="7" />
-    <text class="sans tool-txt" x="74" y="27">Accounts (Xero)</text>
+  <g transform="translate(16, 150)">
+    <rect class="tool-box" width="156" height="44" rx="7" />
+    <text class="sans tool-txt" x="78" y="27">Accounts &amp; Banking</text>
   </g>
-  <g transform="translate(18, 206)">
-    <rect class="tool-box" width="148" height="44" rx="7" />
-    <text class="sans tool-txt" x="74" y="27">Events &amp; Website</text>
+  <g transform="translate(16, 206)">
+    <rect class="tool-box" width="156" height="44" rx="7" />
+    <text class="sans tool-txt" x="78" y="27">Events &amp; Website</text>
   </g>
 
   <!-- Zone 2: Clean wiring + MCP / Endpoint bus -->
-  <path class="wire" d="M166 60 C186 60, 188 78, 204 78" />
-  <path class="wire" d="M166 116 C186 116, 188 122, 204 122" />
-  <path class="wire" d="M166 172 C186 172, 188 166, 204 166" />
-  <path class="wire" d="M166 228 C186 228, 188 210, 204 210" />
+  <path class="wire" d="M172 60 C188 60, 190 78, 206 78" />
+  <path class="wire" d="M172 116 C188 116, 190 122, 206 122" />
+  <path class="wire" d="M172 172 C188 172, 190 166, 206 166" />
+  <path class="wire" d="M172 228 C188 228, 190 210, 206 210" />
 
-  <rect class="bus-box" x="204" y="38" width="34" height="212" rx="7" />
-  <text class="mono bus-txt" transform="translate(225, 144) rotate(-90)">MCPs + ENDPOINTS</text>
+  <rect class="bus-box" x="206" y="38" width="34" height="212" rx="7" />
+  <text class="mono bus-txt" transform="translate(227, 144) rotate(-90)">MCPs + ENDPOINTS</text>
 
-  <path class="wire" d="M238 102 H266" />
-  <path class="wire" d="M238 186 H266" />
+  <path class="wire" d="M240 102 H268" />
+  <path class="wire" d="M240 186 H268" />
 
   <!-- Zone 3: Connected operational layer -->
-  <rect class="core-box" x="266" y="38" width="314" height="212" rx="10" />
-  <text class="sans core-title" x="284" y="63">Tidy records, clear rules &amp; privacy</text>
+  <rect class="core-box" x="268" y="38" width="314" height="212" rx="10" />
+  <text class="sans core-title" x="286" y="63">Tidy records, clear rules &amp; privacy</text>
 
   <!-- Surgical friction node 1: Kyne Compose -->
-  <g transform="translate(282, 76)">
+  <g transform="translate(284, 76)">
     <rect class="node-box-hi" width="282" height="42" rx="6" />
     <circle class="node-dot" cx="14" cy="21" r="4.5" />
     <text class="sans node-title" x="26" y="18">Kyne Compose</text>
@@ -104,7 +104,7 @@
   </g>
 
   <!-- Surgical friction node 2: Relationship & reconciliation -->
-  <g transform="translate(282, 126)">
+  <g transform="translate(284, 126)">
     <rect class="node-box" width="282" height="42" rx="6" />
     <circle class="node-dot" cx="14" cy="21" r="4.5" />
     <text class="sans node-title" x="26" y="18">Relationship &amp; payment match</text>
@@ -112,7 +112,7 @@
   </g>
 
   <!-- Hot-swappable Model-Agnostic Slot (c1 stays permanently opaque underneath c2/c3) -->
-  <g transform="translate(282, 178)">
+  <g transform="translate(284, 178)">
     <rect class="slot-outline" width="282" height="60" rx="7" />
     <text class="mono slot-lbl" x="12" y="17">MODEL-AGNOSTIC ADAPTER SLOT</text>
 
@@ -131,8 +131,8 @@
   </g>
 
   <!-- Zone 4: Human steps out of the middle -->
-  <path class="wire" d="M580 144 H610" />
-  <circle class="node-dot pulse" cx="595" cy="144" r="3.5" />
+  <path class="wire" d="M582 144 H610" />
+  <circle class="node-dot pulse" cx="596" cy="144" r="3.5" />
 
   <g transform="translate(610, 94)">
     <rect class="you-box" width="132" height="100" rx="10" />
