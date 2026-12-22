@@ -1,15 +1,15 @@
 # Kia ora, I’m Cal
 
-I connect the tools organisations already run using clean endpoints, MCPs, and practical software, giving small teams real leverage without a six-month integration project or another bloated dashboard. AI only goes where it removes genuine daily friction, rather than bolting a copilot onto everything and wondering three months later why nobody touches it. Everything underneath stays model-agnostic so the setup moves with the times instead of locking into one vendor.
+I connect the tools organisations already run using clean endpoints, MCPs, and practical software, giving small teams real leverage without a six-month integration project or another bloated dashboard. AI only goes where it removes genuine daily friction, rather than bolting generic AI onto everything and wondering three months later why nobody touches it. Everything underneath stays model-agnostic so the setup moves with the times instead of locking into one vendor.
 
 <picture>
   <source media="(prefers-color-scheme: dark)" srcset="assets/connected-systems-dark.svg">
-  <img src="assets/connected-systems-light.svg" width="760" alt="Existing tools (email, Stripe payments, Xero accounts, events and website) stay put on the left and connect via MCPs and clean endpoints into an operational layer of tidy records, rules, and permissions. AI sits only at real friction points such as Kyne Compose, backed by a swappable model-agnostic slot, while a person steps out of manual glue to review and decide on the right.">
+  <img src="assets/connected-systems-light.svg" width="760" alt="Existing tools (email and inbox, payments and billing, accounts and banking, events and website) stay put on the left and connect through verified endpoints and MCPs into a verified data spine with full activity, rules, and no free access. AI sits only at real friction points such as Kyne Compose, backed by a swappable model-agnostic slot, while people step out of manual glue on the right to review, approve, and run live artifacts and local apps.">
 </picture>
 
 ## Live systems built this way
 
-**[Kyne](https://calmren.com/kyne)** keeps contacts, payments, event registrations, and communications together alongside Stripe, Xero, Postmark, Humanitix, and website forms. It includes **Kyne Compose**: one person drafts, clear rules handle the layout, another checks it, and nobody loses an afternoon fighting a rich-text editor. In production in New Zealand.
+**[Kyne](https://calmren.com/kyne)** acts as an organisational **data spine** rather than a traditional screen-heavy CRM, capturing contacts and their activity across payments, accounting, events, email, and website forms. AI and assistants never get free rein over raw data: they connect exclusively through **verified, permissioned endpoints** so figures aren’t hallucinated. That gives teams purpose-built workflows like **Kyne Compose** (publishing without losing an afternoon to a rich-text editor), alongside the freedom to spin up live artifacts, focused views, or small apps on their own machine without building another bloated dashboard. In production in New Zealand.
 
 **[Newsren](https://calmren.com/newsren)** reads across news sources, maps the people, themes, and developments that connect, and turns them into a focused briefing rather than another noisy feed. Live in production.
 
@@ -26,7 +26,7 @@ Instead of dragging columns, fixing spacing bugs, and juggling recipient lists a
 <details>
 <summary><strong>Example: Payments, accounts, and records without CSV glue</strong></summary>
 <br>
-Stripe subscriptions, Xero bank activity, event tickets, and website enquiries connect directly into one privacy-isolated timeline. Routine matches reconcile automatically so people only spend time on genuine edge cases.
+Recurring payments, accounting and bank activity, event tickets, and website enquiries connect directly into one privacy-isolated timeline. Routine matches reconcile automatically so people only spend time on genuine edge cases.
 </details>
 
 ---
