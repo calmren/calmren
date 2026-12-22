@@ -15,7 +15,7 @@ I connect the tools organisations already run using clean endpoints, MCPs, and p
 
 ### Keeping production solid as models move
 
-Generating code is the easy part now; keeping real organisations safe in daily production is the work. Changes ship through a lean, model-agnostic verification harness across rival AI models so no model marks its own homework, and every release carries exact-commit test and privacy checks. Rule one is that every line in the harness has to earn its place: test across as many models as you can afford, and set time aside continuously to prune and adjust as models change so yesterday’s scaffolding never gets in the way.
+Generating code is the easy part now; keeping real organisations safe in daily production is the work. Changes ship through a lean, model-agnostic verification harness across rival AI models so no model marks its own homework, backed by exact-commit reviews and risk-triggered checks. Rule one is that every line in the harness has to earn its place: test across as many models as you can afford, and set time aside continuously to prune and adjust as models change so yesterday’s scaffolding never gets in the way.
 
 <details>
 <summary><strong>Example: Publishing without rich-text editor misery (Kyne Compose)</strong></summary>
