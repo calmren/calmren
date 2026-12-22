@@ -1,0 +1,162 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 760 292" width="760" height="292" role="img" aria-labelledby="title desc">
+  <title id="title">Same tools, clean wiring, swappable AI</title>
+  <desc id="desc">Existing tools (Email and Postmark, Stripe Payments, Xero Accounts, Events and Website) stay fixed on the left and connect through MCPs and clean endpoints into an operational framework of tidy records, rules, and permissions. AI is applied surgically at friction points like Kyne Compose, backed by a hot-swappable model-agnostic adapter slot, while the human steps out of the middle to review and decide.</desc>
+  <style>
+    .bg { fill: #f6fafa; stroke: #d5e2e2; stroke-width: 1.25; }
+    .sans { font-family: ui-sans-serif, -apple-system, BlinkMacSystemFont, "Segoe UI", Helvetica, Arial, sans-serif; }
+    .mono { font-family: ui-monospace, SFMono-Regular, "SF Mono", Menlo, Consolas, monospace; letter-spacing: 0.04em; }
+    .zone-hdr { fill: #4a5e5e; font-size: 11px; font-weight: 600; }
+    .tool-box { fill: #ffffff; stroke: #b8cccc; stroke-width: 1.4; }
+    .tool-txt { fill: #132222; font-size: 13px; font-weight: 500; text-anchor: middle; }
+    .wire { fill: none; stroke: #1f6361; stroke-width: 1.8; }
+    .bus-box { fill: #18514f; stroke: #123e3d; stroke-width: 1.2; }
+    .bus-txt { fill: #ffffff; font-size: 11px; font-weight: 600; text-anchor: middle; }
+    .core-box { fill: #ffffff; stroke: #1f6361; stroke-width: 1.75; }
+    .core-title { fill: #132222; font-size: 13.5px; font-weight: 600; }
+    .node-box { fill: #f2f8f8; stroke: #bdd2d2; stroke-width: 1.25; }
+    .node-box-hi { fill: #edf7f6; stroke: #1f6361; stroke-width: 1.4; }
+    .node-dot { fill: #18514f; }
+    .node-title { fill: #132222; font-size: 12.5px; font-weight: 600; }
+    .node-sub { fill: #3c5050; font-size: 11.5px; }
+    .slot-outline { fill: #f8fbfb; stroke: #1f6361; stroke-width: 1.4; stroke-dasharray: 5 4; }
+    .slot-lbl { fill: #3c5050; font-size: 10.5px; font-weight: 600; }
+    .pill-a { fill: #18514f; }
+    .pill-b { fill: #255a46; }
+    .pill-c { fill: #2a4d63; }
+    .pill-txt { fill: #ffffff; font-size: 12px; font-weight: 600; text-anchor: middle; }
+    .you-box { fill: #18514f; stroke: #123e3d; stroke-width: 1.4; }
+    .you-title { fill: #ffffff; font-size: 15.5px; font-weight: 600; text-anchor: middle; }
+    .you-sub { fill: #d7eceb; font-size: 12px; text-anchor: middle; }
+    .foot { fill: #445858; font-size: 11.5px; text-anchor: middle; }
+    .c1, .c2, .c3, .pulse { opacity: 0; }
+    .c0 { opacity: 1; }
+
+    @media (prefers-reduced-motion: no-preference) {
+      .c0 { opacity: 0; }
+      .c1 { animation: slotOne 15s infinite cubic-bezier(0.16, 1, 0.3, 1); }
+      .c2 { animation: slotTwo 15s infinite cubic-bezier(0.16, 1, 0.3, 1); }
+      .c3 { animation: slotThree 15s infinite cubic-bezier(0.16, 1, 0.3, 1); }
+      .pulse { animation: travel 5s infinite ease-in-out; }
+    }
+
+    @keyframes slotOne {
+      0%, 2% { opacity: 0; transform: translateY(-6px); }
+      6%, 28% { opacity: 1; transform: translateY(0); }
+      33%, 100% { opacity: 0; transform: translateY(6px); }
+    }
+    @keyframes slotTwo {
+      0%, 33% { opacity: 0; transform: translateY(-6px); }
+      39%, 61% { opacity: 1; transform: translateY(0); }
+      66%, 100% { opacity: 0; transform: translateY(6px); }
+    }
+    @keyframes slotThree {
+      0%, 66% { opacity: 0; transform: translateY(-6px); }
+      72%, 94% { opacity: 1; transform: translateY(0); }
+      99%, 100% { opacity: 0; transform: translateY(6px); }
+    }
+    @keyframes travel {
+      0%, 100% { opacity: 0.25; }
+      50% { opacity: 1; }
+    }
+  </style>
+
+  <!-- Subtle architectural canvas -->
+  <rect class="bg" x="1" y="1" width="758" height="290" rx="12" />
+
+  <!-- Column headers -->
+  <text class="mono zone-hdr" x="20" y="25">EXISTING TOOLS</text>
+  <text class="mono zone-hdr" x="276" y="25">CONNECTED FRAMEWORK</text>
+  <text class="mono zone-hdr" x="606" y="25">OUT OF THE MIDDLE</text>
+
+  <!-- Zone 1: Existing tools (stay fixed) -->
+  <g transform="translate(20, 38)">
+    <rect class="tool-box" width="148" height="44" rx="7" />
+    <text class="sans tool-txt" x="74" y="27">Email &amp; Postmark</text>
+  </g>
+  <g transform="translate(20, 94)">
+    <rect class="tool-box" width="148" height="44" rx="7" />
+    <text class="sans tool-txt" x="74" y="27">Payments (Stripe)</text>
+  </g>
+  <g transform="translate(20, 150)">
+    <rect class="tool-box" width="148" height="44" rx="7" />
+    <text class="sans tool-txt" x="74" y="27">Accounts (Xero)</text>
+  </g>
+  <g transform="translate(20, 206)">
+    <rect class="tool-box" width="148" height="44" rx="7" />
+    <text class="sans tool-txt" x="74" y="27">Events &amp; Website</text>
+  </g>
+
+  <!-- Zone 2: Clean wiring + MCP / Endpoint bus -->
+  <path class="wire" d="M168 60 C190 60, 192 78, 212 78" />
+  <path class="wire" d="M168 116 C190 116, 192 122, 212 122" />
+  <path class="wire" d="M168 172 C190 172, 192 166, 212 166" />
+  <path class="wire" d="M168 228 C190 228, 192 210, 212 210" />
+
+  <rect class="bus-box" x="212" y="38" width="34" height="212" rx="7" />
+  <text class="mono bus-txt" transform="translate(233, 144) rotate(-90)">MCPs + ENDPOINTS</text>
+
+  <path class="wire" d="M246 102 H276" />
+  <path class="wire" d="M246 186 H276" />
+
+  <!-- Zone 3: Connected operational layer -->
+  <rect class="core-box" x="276" y="38" width="292" height="212" rx="10" />
+  <text class="sans core-title" x="294" y="63">Tidy records, clear rules &amp; privacy</text>
+
+  <!-- Surgical friction node 1: Kyne Compose -->
+  <g transform="translate(292, 76)">
+    <rect class="node-box-hi" width="260" height="42" rx="6" />
+    <circle class="node-dot" cx="14" cy="21" r="4.5" />
+    <text class="sans node-title" x="27" y="18">Kyne Compose</text>
+    <text class="sans node-sub" x="27" y="34">Plain draft to layout, no editor fight</text>
+  </g>
+
+  <!-- Surgical friction node 2: Relationship & reconciliation -->
+  <g transform="translate(292, 126)">
+    <rect class="node-box" width="260" height="42" rx="6" />
+    <circle class="node-dot" cx="14" cy="21" r="4.5" />
+    <text class="sans node-title" x="27" y="18">Relationship &amp; payment match</text>
+    <text class="sans node-sub" x="27" y="34">Routine items matched; edge cases flagged</text>
+  </g>
+
+  <!-- Hot-swappable Model-Agnostic Slot -->
+  <g transform="translate(292, 178)">
+    <rect class="slot-outline" width="260" height="60" rx="7" />
+    <text class="mono slot-lbl" x="12" y="17">MODEL-AGNOSTIC ADAPTER SLOT</text>
+
+    <!-- Static / reduced-motion fallback -->
+    <g class="c0">
+      <rect class="pill-a" x="10" y="24" width="240" height="28" rx="5" />
+      <text class="sans pill-txt" x="130" y="42">Cloud or Private Local LLM (swappable)</text>
+    </g>
+
+    <!-- Animated swap cartridges (no-preference only; nothing else moves) -->
+    <g class="c1">
+      <rect class="pill-a" x="10" y="24" width="240" height="28" rx="5" />
+      <text class="sans pill-txt" x="130" y="42">Frontier Cloud LLM (swappable)</text>
+    </g>
+    <g class="c2">
+      <rect class="pill-b" x="10" y="24" width="240" height="28" rx="5" />
+      <text class="sans pill-txt" x="130" y="42">Private Local LLM (sensitive work)</text>
+    </g>
+    <g class="c3">
+      <rect class="pill-c" x="10" y="24" width="240" height="28" rx="5" />
+      <text class="sans pill-txt" x="130" y="42">Next Quarter’s Best Model</text>
+    </g>
+  </g>
+
+  <!-- Zone 4: Human steps out of the middle -->
+  <path class="wire" d="M568 144 H606" />
+  <circle class="node-dot pulse" cx="587" cy="144" r="3.5" />
+
+  <g transform="translate(606, 94)">
+    <rect class="you-box" width="134" height="100" rx="10" />
+    <text class="sans you-title" x="67" y="40">You decide</text>
+    <text class="sans you-sub" x="67" y="62">Review &amp; approve</text>
+    <text class="sans you-sub" x="67" y="80">Zero CSV glue</text>
+  </g>
+
+  <!-- Grounding footer captions -->
+  <text class="sans foot" x="94" y="274">Keep what already works</text>
+  <text class="sans foot" x="422" y="274">Models change; records and rules stay put</text>
+  <text class="sans foot" x="673" y="274">Minutes, not afternoons</text>
+</svg>

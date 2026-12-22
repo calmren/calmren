@@ -1,31 +1,36 @@
-# Calmren
+# Kia ora, I’m Cal
 
-Kia ora!. My goal is simple, task-focused AI solutions anyone can use, whether you’re a student, creator, or just AI-curious. Based in Aotearoa, I’m all about making powerful tech genuinely useful for everyday life.
+I connect the tools organisations already run using clean endpoints, MCPs, and practical software, giving small teams real leverage without a six-month integration project or another bloated dashboard. AI only goes where it removes genuine daily friction, rather than bolting a copilot onto everything and wondering three months later why nobody touches it. Everything underneath stays model-agnostic so the setup moves with the times instead of locking into one vendor.
 
+<picture>
+  <source media="(prefers-color-scheme: dark)" srcset="assets/connected-systems-dark.svg">
+  <img src="assets/connected-systems-light.svg" width="760" alt="Existing tools (email, Stripe payments, Xero accounts, events and website) stay put on the left and connect via MCPs and clean endpoints into an operational layer of tidy records, rules, and permissions. AI sits only at real friction points such as Kyne Compose, backed by a swappable model-agnostic slot, while a person steps out of manual glue to review and decide on the right.">
+</picture>
 
-## 🛠️ Dev skills
+### Live systems built this way
 
-### Languages & Core Technologies
-![TypeScript](https://img.shields.io/badge/-TypeScript-3178C6?style=flat-square&logo=typescript&logoColor=white)
-![Python](https://img.shields.io/badge/-Python-3776AB?style=flat-square&logo=python&logoColor=white)
-![GraphQL](https://img.shields.io/badge/-GraphQL-E10098?style=flat-square&logo=graphql&logoColor=white)
+**[Kyne](https://calmren.com/kyne)** keeps contacts, payments, event registrations, and communications together alongside Stripe, Xero, Postmark, Humanitix, and website forms. It includes **Kyne Compose**: one person drafts, clear rules handle the layout, another checks it, and nobody loses an afternoon fighting a rich-text editor. In production in New Zealand.
 
-### Frameworks & Libraries
-![React](https://img.shields.io/badge/-React-61DAFB?style=flat-square&logo=react&logoColor=black)
-![Vue.js](https://img.shields.io/badge/-Vue.js-4FC08D?style=flat-square&logo=vue.js&logoColor=white)
-![Next.js](https://img.shields.io/badge/-Next.js-000000?style=flat-square&logo=next.js&logoColor=white)
-![Nuxt.js](https://img.shields.io/badge/-Nuxt.js-00DC82?style=flat-square&logo=nuxt.js&logoColor=white)
-![FastAPI](https://img.shields.io/badge/-FastAPI-009688?style=flat-square&logo=fastapi&logoColor=white)
-![Astro](https://img.shields.io/badge/-Astro-FF5D01?style=flat-square&logo=astro&logoColor=white)
-![Tailwind CSS](https://img.shields.io/badge/-Tailwind%20CSS-06B6D4?style=flat-square&logo=tailwindcss&logoColor=white)
-![UnoCSS](https://img.shields.io/badge/-UnoCSS-333333?style=flat-square&logo=unocss&logoColor=white)
+**[Newsren](https://calmren.com/newsren)** reads across news sources, maps the people, themes, and developments that connect, and turns them into a focused briefing rather than another noisy feed. Live in production.
 
-### Data & Infrastructure
-![Neo4j](https://img.shields.io/badge/-Neo4j-008CC1?style=flat-square&logo=neo4j&logoColor=white)
-![Prisma](https://img.shields.io/badge/-Prisma-2D3748?style=flat-square&logo=prisma&logoColor=white)
-![PostgreSQL](https://img.shields.io/badge/-PostgreSQL-336791?style=flat-square&logo=postgresql&logoColor=white)
-![Docker](https://img.shields.io/badge/-Docker-2496ED?style=flat-square&logo=docker&logoColor=white)
+### Keeping production solid as models move
 
-### AI & Machine Learning
-![TensorFlow](https://img.shields.io/badge/-TensorFlow-FF6F00?style=flat-square&logo=tensorflow&logoColor=white)
-![PyTorch](https://img.shields.io/badge/-PyTorch-EE4C2C?style=flat-square&logo=pytorch&logoColor=white)
+Generating code is the easy part now; keeping real organisations safe in daily production is the work. Changes ship through a lean, model-agnostic verification harness across rival AI models so no model marks its own homework, and every release carries exact-commit test and privacy checks. Rule one is that every line in the harness has to earn its place: test across as many models as you can afford, and set time aside continuously to prune and adjust as models change so yesterday’s scaffolding never gets in the way.
+
+<details>
+<summary><strong>Example: Publishing without rich-text editor misery (Kyne Compose)</strong></summary>
+<br>
+Instead of dragging columns, fixing spacing bugs, and juggling recipient lists across separate tabs, staff write plain content once. Deterministic templates and consent rules shape the send, a second person reviews and approves, and delivery events flow straight back to the relationship history.
+</details>
+
+<details>
+<summary><strong>Example: Payments, accounts, and records without CSV glue</strong></summary>
+<br>
+Stripe subscriptions, Xero bank activity, event tickets, and website enquiries connect directly into one privacy-isolated timeline. Routine matches reconcile automatically so people only spend time on genuine edge cases.
+</details>
+
+---
+
+Production repositories stay private because real organisations run on them, though I share sanitised harness patterns and occasional working notes as things prove out. Currently at capacity for client builds; more context lives at [calmren.com](https://calmren.com).
+
+<sub>Carleen Chamberlain · Calmren · Aotearoa New Zealand</sub>
